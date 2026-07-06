@@ -1,0 +1,53 @@
+h2{font-size: 30px;}
+p{font-size: 25px;}
+body{color: white;
+    background-color: green;
+    font-family: cursive;
+    font-size: 25px;
+    border: 1px solid whitesmoke;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 30px;
+    }
+    a{color: gold;
+        text-decoration: none;
+        font-size: 20px;
+    }
+    h1{font-size: 40px;
+    text-align: center;}
+    button{background-color: brown;
+        border-radius: 10px;
+    }
+ .ty{color: gold;
+        text-decoration: none;
+        font-size: 25px;}
+        .xx{background-color: brown;}
+        .p{font-family: cursive;
+            border-radius: 5px;
+        }
+        .gde{width: 900px ;
+            height: 300px;
+            display: flex;
+            
+        }
+
+        .refr{width: 200px;
+            align-self: center;
+        }
+        .ggg{font-size: 60px;}
+        .ete{font-size: 15px}
+        .efcc{color: gold;
+            font-size: 15px;
+            text-decoration: none;
+        }
+
+
+
+
+
+         
+
+                
+               
+                
+                
